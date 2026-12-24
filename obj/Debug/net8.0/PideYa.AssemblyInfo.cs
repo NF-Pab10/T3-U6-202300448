@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PideYa")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b8d568326ff09a25a1fe82f1ff1678db4796f94a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c0c5b1f170002b56dd10828631bbb7061116c533")]
 [assembly: System.Reflection.AssemblyProductAttribute("PideYa")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PideYa")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
