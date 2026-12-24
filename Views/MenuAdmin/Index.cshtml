@@ -9,11 +9,10 @@
     {
         <tr>
             <td>@p.Nombre</td>
-            <td>Q@p.Precio.ToString("0.00")</td>
+            <td>Q@(p.Precio.ToString("0.00"))</td>
             <td>@(p.Activo ? "Activo" : "Inactivo")</td>
             <td>
-                <form asp-action="CambiarEstado" method="post">
-                    @Html.AntiForgeryToken()
+                <form action="/MenuAdmin/CambiarEstado" method="post">
                     <input type="hidden" name="id" value="@p.Id" />
                     <button type="submit" class="btn btn-primary btn-sm">@(p.Activo ? "Desactivar" : "Activar")</button>
                 </form>

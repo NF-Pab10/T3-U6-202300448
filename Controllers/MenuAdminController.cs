@@ -8,7 +8,6 @@ public class MenuAdminController : Controller
     public IActionResult Index() => View(ProductosEnMemoria.Lista);
 
     [HttpPost]
-    [ValidateAntiForgeryToken]
     public IActionResult CambiarEstado(int id)
     {
         var producto = ProductosEnMemoria.Lista.FirstOrDefault(p => p.Id == id);
